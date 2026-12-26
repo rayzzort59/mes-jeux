@@ -81,7 +81,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 /* 6. prochain jeu */
 .ciel{gap:14px;min-height:min(900px,calc(100svh - var(--barre)));padding-block:132px 40px}.ciel .decor{object-position:50% 60%}
 .nuages{position:absolute;left:0;right:0;top:-104px;height:210px;background:url(images/nuages.webp) 50% 0/993px 210px repeat-x;pointer-events:none}
-.ciel .lettrage img{height:auto;width:min(80vw,clamp(270px,40svh,480px))}.renard img{width:auto;height:clamp(250px,40svh,440px)}
+.ciel .lettrage img{height:auto;width:min(88vw,clamp(300px,74svh,680px))}.ciel .chapeau{margin:-4px 0 4px;color:var(--encre)}.renard img{width:auto;height:clamp(250px,40svh,440px)}
 .b1{--x:4%;--y:42%;--w:78px;--d:7s;--t:-2s}.b2{--x:80%;--y:52%;--w:62px;--d:9s;--t:-5s}.b3{--x:9%;--y:69%;--w:46px;--d:8s;--t:-1s}
 
 .pied{position:relative;border-top:4px solid var(--orange);padding:26px var(--cote) calc(28px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 30px;font:400 17px/1.2 var(--titre)}
