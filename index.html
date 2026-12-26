@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bubble Pitou et mes jeux mobiles</title>
+<meta name="description" content="Bubble Pitou, le jeu mobile où un petit volcan fait éclater les boules de lave à travers 12 mondes. Et le prochain jeu, qui se prépare.">
+<meta name="theme-color" content="#2b1426">
+<meta property="og:title" content="Mes jeux mobiles">
+<meta property="og:description" content="Vise, tire et fais éclater les boules de lave avec Pitou le petit volcan.">
+<link rel="icon" href="images/icone-192.png">
+<link rel="apple-touch-icon" href="images/icone-180.png">
+<link rel="preload" href="fonts/lilita-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<!-- adresse -->
+<link rel="canonical" href="https://rayzzort59.github.io/mes-jeux/">
+<meta property="og:url" content="https://rayzzort59.github.io/mes-jeux/">
+<meta property="og:image" content="https://rayzzort59.github.io/mes-jeux/images/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /adresse -->
+</head>
+<body>
+<header class="barre"><div><a class="site" href="#haut"><img src="images/icone-192.png" width="192" height="192" alt="">Mes jeux mobiles</a>
+  <nav aria-label="Sections"><a href="#jouer">Comment jouer</a><a href="#pouvoirs">Les pouvoirs</a><a href="#mondes">Les mondes</a><a href="#prochain">Le prochain jeu</a></nav></div></header>
+<main id="haut">
+  <section class="scene hero">
+    <img class="decor" src="images/decor-ile.webp" width="1920" height="1080" alt="">
+    <i class="braise" style="--x:9%;--w:20px;--d:13s;--t:-2s"></i><i class="braise" style="--x:36%;--w:14px;--d:16s;--t:-11s"></i><i class="braise" style="--x:72%;--w:16px;--d:15s;--t:-6s"></i><i class="braise" style="--x:92%;--w:22px;--d:12s;--t:-9s"></i>
+    <img class="flotte boule" style="--x:50%;--y:9%;--w:96px;--d:7s;--t:-3s" src="images/g-arc.webp" width="294" height="295" alt=""><img class="flotte boule" style="--x:2.5%;--y:47%;--w:82px;--d:9s;--t:-1s" src="images/b1.webp" width="260" height="260" alt=""><img class="flotte boule" style="--x:91%;--y:64%;--w:88px;--d:8s;--t:-5s" src="images/b2.webp" width="260" height="260" alt=""><img class="flotte boule" style="--x:48%;--y:44%;--w:74px;--d:6s;--t:-2s" src="images/b0.webp" width="259" height="260" alt="">
+    <div class="bloc">
+      <h1 class="logo"><img src="images/logo.webp" width="1089" height="482" alt="Bubble Pitou"></h1>
+      <p class="bulle">Vise, tire et fais éclater les boules de lave avec moi !</p>
+      <a class="plaque" href="#jouer"><img src="images/mot-decouvrir.webp" width="1182" height="187" alt="Découvrir Bubble Pitou"></a>
+      <p class="capsule" data-sortie>Bientôt sur Android et iPhone</p>
+    </div>
+    <picture class="pitou"><source media="(prefers-reduced-motion:reduce)" srcset="images/pitou-repos-fixe.webp"><img src="images/pitou-repos.webp" width="760" height="820" alt="Pitou, le petit volcan, lève les bras de joie"></picture>
+    <div class="coulure"></div>
+  </section>
+
+  <section class="scene jouer" id="jouer">
+    <h2 class="lettrage deux"><picture><source media="(max-width:899px)" srcset="images/mot-comment-jouer.webp" width="1038" height="324"><img src="images/mot-jouer.webp" width="1748" height="158" alt="Comment jouer"></picture></h2>
+    <p class="chapeau">Un doigt suffit. Le volcan fait le reste.</p>
+    <div class="partie">
+      <div class="telephone"><video src="images/film.mp4" poster="images/film.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="Une partie de Bubble Pitou dans la mine aux cristaux"></video></div>
+      <ol class="etapes">
+          <li><span class="numero" style="--b:url(images/b0.webp)">1</span><h3>Vise</h3><p>Glisse ton doigt : les pointillés montrent où ira la boule.</p></li>
+          <li><span class="numero" style="--b:url(images/b2.webp)">2</span><h3>Lâche</h3><p>Trois boules de la même couleur se touchent ? Elles éclatent.</p></li>
+      </ol>
+      <ol class="etapes" start="3">
+          <li><span class="numero" style="--b:url(images/b3.webp)">3</span><h3>Fais tout tomber</h3><p>Les boules accrochées dessous partent avec elles.</p></li>
+          <li><span class="numero" style="--b:url(images/b1.webp)">4</span><h3>Réveille le volcan</h3><p>La jauge est pleine ? Touche Pitou, c’est l’éruption !</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="scene pouvoirs" id="pouvoirs">
+    <img class="decor" src="images/decor-galaxie.webp" width="2400" height="1340" alt="" loading="lazy">
+    <h2 class="lettrage"><img src="images/mot-pouvoirs.webp" width="1484" height="156" alt="Les pouvoirs" loading="lazy"></h2>
+    <p class="chapeau">Quatre boules à garder pour les niveaux qui résistent.</p>
+    <ul>
+      <li><img src="images/g-arc.webp" width="300" height="300" alt="" loading="lazy" style="--d:5s;--t:0s"><h3>Arc-en-ciel</h3><p>Éclate chaque couleur qu’il touche.</p></li>
+      <li><img src="images/g-soleil.webp" width="300" height="300" alt="" loading="lazy" style="--d:6s;--t:-2s"><h3>Soleil</h3><p>Explose tout autour de lui.</p></li>
+      <li><img src="images/g-lave.webp" width="300" height="300" alt="" loading="lazy" style="--d:5.5s;--t:-4s"><h3>Lave</h3><p>Traverse tout sur son chemin.</p></li>
+      <li><img src="images/g-eclair.webp" width="300" height="300" alt="" loading="lazy" style="--d:6.5s;--t:-1s"><h3>Éclair</h3><p>Balaie deux rangées d’un coup.</p></li>
+    </ul>
+  </section>
+
+  <section class="scene mondes" id="mondes">
+    <h2 class="lettrage"><img src="images/mot-mondes.webp" width="1120" height="156" alt="12 mondes" loading="lazy"></h2>
+    <p class="chapeau">250 niveaux, de l’île aux volcans au fjord du Nord.</p>
+    <div class="frise">
+      <button class="monde la" type="button" aria-expanded="true"><picture><source media="(max-width:899px)" srcset="images/mondes/a01-tel.webp"><img src="images/mondes/a01.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b0.webp)">1</span><span class="mot">L’île aux volcans<small>Niveaux 1 à 21</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a02-tel.webp"><img src="images/mondes/a02.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b2.webp)">2</span><span class="mot">La fête foraine<small>Niveaux 22 à 42</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a03-tel.webp"><img src="images/mondes/a03.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b3.webp)">3</span><span class="mot">La mine aux cristaux<small>Niveaux 43 à 63</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a04-tel.webp"><img src="images/mondes/a04.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b1.webp)">4</span><span class="mot">L’âge de pierre<small>Niveaux 64 à 83</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a05-tel.webp"><img src="images/mondes/a05.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b0.webp)">5</span><span class="mot">Le château<small>Niveaux 84 à 104</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a06-tel.webp"><img src="images/mondes/a06.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b2.webp)">6</span><span class="mot">La galaxie<small>Niveaux 105 à 125</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a07-tel.webp"><img src="images/mondes/a07.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b3.webp)">7</span><span class="mot">Les montgolfières<small>Niveaux 126 à 146</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a08-tel.webp"><img src="images/mondes/a08.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b1.webp)">8</span><span class="mot">La fabrique de bonbons<small>Niveaux 147 à 167</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a09-tel.webp"><img src="images/mondes/a09.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b0.webp)">9</span><span class="mot">Le village en fête<small>Niveaux 168 à 188</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a10-tel.webp"><img src="images/mondes/a10.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b2.webp)">10</span><span class="mot">La salle d’arcade<small>Niveaux 189 à 208</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a11-tel.webp"><img src="images/mondes/a11.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b3.webp)">11</span><span class="mot">La chocolaterie<small>Niveaux 209 à 229</small></span></span></button>
+      <button class="monde" type="button" aria-expanded="false"><picture><source media="(max-width:899px)" srcset="images/mondes/a12-tel.webp"><img src="images/mondes/a12.webp" alt="" loading="lazy"></picture><span class="nom"><span class="numero" style="--b:url(images/b1.webp)">12</span><span class="mot">Le fjord du Nord<small>Niveaux 230 à 250</small></span></span></button>
+    </div>
+  </section>
+
+  <section class="scene gratuit">
+    <img class="decor" src="images/decor-nuit.webp" width="1920" height="1080" alt="" loading="lazy">
+    <h2 class="lettrage"><img src="images/mot-gratuit.webp" width="932" height="157" alt="Gratuit" loading="lazy"></h2>
+    <p class="chapeau">Du niveau 1 au niveau 250, sans payer.</p>
+    <p class="detail">Pas de publicité, pas de compte, pas besoin de connexion. Les achats de vies et de pouvoirs sont facultatifs.</p>
+    <div class="magasins"><p class="capsule" data-magasin="googlePlay" data-nom="Jouer sur Android">Bientôt sur Google Play</p><p class="capsule" data-magasin="appStore" data-nom="Jouer sur iPhone">Bientôt sur l’App Store</p></div>
+    <picture class="pitou"><source media="(prefers-reduced-motion:reduce)" srcset="images/pitou-dort-fixe.webp"><img src="images/pitou-dort.webp" width="562" height="560" alt="Pitou fait la sieste" loading="lazy"></picture>
+  </section>
+
+  <section class="scene ciel" id="prochain">
+    <img class="decor" src="images/decor-ciel.webp" width="2400" height="1340" alt="" loading="lazy"><div class="nuages"></div>
+    <img class="flotte b1" src="images/ballon0.webp" width="260" height="360" alt="" loading="lazy"><img class="flotte b2" src="images/ballon3.webp" width="261" height="360" alt="" loading="lazy"><img class="flotte b3" src="images/ballon2.webp" width="260" height="360" alt="" loading="lazy">
+    <h2 class="lettrage"><img src="images/mot-prochain-jeu.webp" width="1221" height="368" alt="Le prochain jeu" loading="lazy"></h2>
+    <p class="bulle">Aligne trois pièces et envole-toi avec moi au pays des montgolfières !</p>
+    <picture class="renard"><source media="(prefers-reduced-motion:reduce)" srcset="images/renard-repos-fixe.webp"><img src="images/renard-repos.webp" width="513" height="665" alt="Le renard aviateur du prochain jeu" loading="lazy"></picture>
+    <p class="capsule">En préparation</p>
+  </section>
+</main>
+<footer class="pied"><a href="#haut">Revenir en haut</a><a href="confidentialite-bubble-pitou.html">Confidentialité</a><a data-legal hidden href="mentions-legales.html">Mentions légales</a><a data-contact hidden>Me contacter</a></footer>
+<script src="reglages.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
